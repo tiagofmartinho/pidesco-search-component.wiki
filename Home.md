@@ -1,1 +1,1 @@
-Welcome to the pa-iscde-tfmss1 wiki!
+Welcome to the PIDESCO Search component wiki!
